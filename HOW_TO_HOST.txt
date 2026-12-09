@@ -1,0 +1,22 @@
+HOW TO PUT THIS ONLINE (FREE) - students install it on their phones
+===================================================================
+Upload the WHOLE folder (index.html, manifest.json, sw.js, icons/) to any free HTTPS host:
+
+OPTION A - Netlify (easiest, 2 minutes)
+ 1. Go to app.netlify.com/drop  (sign up free)
+ 2. Drag & drop this unzipped folder
+ 3. You get a link like https://yourname.netlify.app  -> share this link with students
+
+OPTION B - GitHub Pages
+ 1. New GitHub repo -> upload all files -> Settings -> Pages -> Deploy from branch (main / root)
+ 2. Link: https://username.github.io/repo-name/
+
+STUDENTS INSTALL:
+ Android (Chrome): open the link -> tap "Install App" button (or menu ⋮ -> Install app / Add to Home screen)
+ iPhone (Safari) : open the link -> Share button -> Add to Home Screen
+
+NOTES
+ - It must be opened through https:// link. Opening index.html directly from files will NOT install.
+ - Updates: re-upload the files; the app auto-refreshes when students are online.
+ - Keep the Supabase URL/key in index.html (already set). Add your new site URL in
+   Supabase -> Authentication -> URL Configuration if you use email login redirects.
